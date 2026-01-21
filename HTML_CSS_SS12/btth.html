@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-learning Dashboard</title>
+    <link rel="stylesheet" href="btth.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-left">Elearning</div>
+
+    <input type="text" class="search" placeholder="Tìm khóa học...">
+
+    <nav class="header-right">
+        <a href="#">Khóa học</a>
+        <a href="#">Tiến độ</a>
+        <a href="#">Hồ sơ</a>
+    </nav>
+</header>
+
+<!-- MAIN -->
+<main class="container">
+
+    <!-- GREETING -->
+    <div class="welcome">
+        <div>
+            <h2>Xin chào, Bạn tôi!</h2>
+            <p>Chúc bạn học tập hiệu quả hôm nay</p>
+        </div>
+        <div class="progress-box">
+            <span>Tiến độ tổng: 68%</span>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COURSE IN PROGRESS -->
+    <section>
+        <h3>Khóa học đang học</h3>
+        <div class="course-list">
+            <div class="card">
+                <img src="https://picsum.photos/400/200?1">
+                <h4>CSS Flexbox & Grid</h4>
+                <p>Hoàn thành: 85%</p>
+                <button>Tiếp tục học</button>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/400/200?2">
+                <h4>JavaScript Cơ bản</h4>
+                <p>Hoàn thành: 42%</p>
+                <button>Tiếp tục học</button>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/400/200?3">
+                <h4>Responsive Web Design</h4>
+                <p>Hoàn thành: 95%</p>
+                <button>Tiếp tục học</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUGGEST -->
+   <section>
+    <h3>Khóa học gợi ý</h3>
+    <div class="course-list big-course">
+        <div class="card">
+            <img src="https://picsum.photos/600/250?4">
+            <h4>React cho người mới</h4>
+            <p>Bắt đầu ngay hôm nay</p>
+            <button>Xem chi tiết</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/600/250?5">
+            <h4>Python Cơ bản</h4>
+            <p>Phù hợp beginner</p>
+            <button>Xem chi tiết</button>
+        </div>
+    </div>
+</section>
+
+</main>
+
+</body>
+</html>
